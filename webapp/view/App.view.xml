@@ -1,0 +1,95 @@
+<mvc:View
+	controllerName="fiori.ecommerce.controller.App"
+	displayBlock="true"
+	height="100%"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m">
+	<App id="app" height="100%">
+	<Page id="page" title="{i18n>pageTitle}" class="sapUiResponsiveContentPadding">
+		<headerContent>
+			<Button
+				icon="sap-icon://cart"
+				text="{/cartTotalCount}"
+				type="Transparent"
+				tooltip="{i18n>cartButtonTooltip}"
+				press=".onOpenCart" />
+		</headerContent>
+		<subHeader>
+			<Toolbar design="Transparent">
+				<SearchField
+					id="searchField"
+					class="fioriEcommerceSearchField"
+					placeholder="{i18n>searchPlaceholder}"
+					liveChange=".onSearchLiveChange"
+					search=".onSearch" />
+			</Toolbar>
+		</subHeader>
+		<content>
+			<Toolbar design="Transparent">
+				<ToolbarSpacer />
+				<Button
+					text="{i18n>addToCart}"
+					icon="sap-icon://cart-approval"
+					type="Emphasized"
+					enabled="{= !!${/selectedId} }"
+					press=".onAddToCart" />
+			</Toolbar>
+			<List
+				id="productList"
+				class="fioriEcommerceList"
+				items="{
+					path: '/visibleProdutos'
+				}"
+				noDataText="Nenhum produto encontrado"
+				mode="None">
+				<CustomListItem type="Active" press=".onProductRowPress">
+					<HBox alignItems="Center" justifyContent="SpaceBetween" width="100%">
+						<VBox class="sapUiSmallMarginBegin sapUiSmallMarginEnd">
+							<Title text="{nome}" level="H5" wrapping="true" />
+							<Text text="{path: 'preco', formatter: '.formatMoney'}" />
+						</VBox>
+						<RadioButton
+							groupName="produtosLoja"
+							selected="{= ${id} === ${/selectedId} }"
+							select=".onProductRadioSelect"
+							class="sapUiSmallMarginEnd" />
+					</HBox>
+				</CustomListItem>
+			</List>
+			<Toolbar design="Transparent">
+				<ToolbarSpacer />
+				<Button
+					text="{i18n>showLess}"
+					icon="sap-icon://less"
+					enabled="{/canShowLess}"
+					press=".onShowLess" />
+				<Button
+					text="{i18n>showMore}"
+					type="Emphasized"
+					icon="sap-icon://add"
+					enabled="{/canShowMore}"
+					press=".onShowMore" />
+			</Toolbar>
+		</content>
+		<footer>
+			<Toolbar class="fioriEcommerceToolbar">
+				<ToolbarSpacer />
+				<Button
+					text="{i18n>addProduct}"
+					type="Emphasized"
+					icon="sap-icon://add-product"
+					press=".onAddProduct" />
+				<Button
+					text="{i18n>removeProduct}"
+					type="Reject"
+					icon="sap-icon://delete"
+					press=".onRemoveProduct" />
+				<Button
+					text="{i18n>editProduct}"
+					icon="sap-icon://edit"
+					press=".onEditProduct" />
+			</Toolbar>
+		</footer>
+	</Page>
+	</App>
+</mvc:View>

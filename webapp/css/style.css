@@ -1,0 +1,37 @@
+/* Viewport cheia: sem isto, a Page não estica e a lista fica com altura quase zero */
+html,
+body {
+	height: 100%;
+	margin: 0;
+}
+
+#content,
+#content > div,
+.sapUiComponentContainer {
+	height: 100%;
+	box-sizing: border-box;
+}
+
+/* Espaçamento da lista de produtos */
+.fioriEcommerceList .sapMCLI {
+	padding-top: 0.25rem;
+	padding-bottom: 0.25rem;
+}
+
+.fioriEcommerceToolbar {
+	flex-wrap: wrap;
+	gap: 0.25rem;
+}
+
+/* Celular: pesquisa em linha inteira; ecrãs maiores: 30% */
+.fioriEcommerceSearchField {
+	width: 100%;
+	max-width: 100%;
+}
+
+@media (min-width: 600px) {
+	.fioriEcommerceSearchField {
+		width: 30%;
+		max-width: 30%;
+	}
+}

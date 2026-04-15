@@ -1,0 +1,24 @@
+{
+	"produtos": [
+		{ "id": 1, "nome": "Notebook", "preco": 3500 },
+		{ "id": 2, "nome": "Mouse", "preco": 80 },
+		{ "id": 3, "nome": "Teclado", "preco": 150 },
+		{ "id": 4, "nome": "Monitor", "preco": 1200 },
+		{ "id": 5, "nome": "Impressora", "preco": 800 },
+		{ "id": 6, "nome": "Cadeira Gamer", "preco": 900 },
+		{ "id": 7, "nome": "Mesa para Computador", "preco": 600 },
+		{ "id": 8, "nome": "Headset", "preco": 250 },
+		{ "id": 9, "nome": "Webcam", "preco": 300 },
+		{ "id": 10, "nome": "Placa de Vídeo", "preco": 2000 },
+		{ "id": 11, "nome": "Processador", "preco": 1500 },
+		{ "id": 12, "nome": "Memória RAM", "preco": 400 },
+		{ "id": 13, "nome": "SSD", "preco": 350 },
+		{ "id": 14, "nome": "Fonte de Alimentação", "preco": 250 },
+		{ "id": 15, "nome": "Gabinete", "preco": 300 },
+		{ "id": 16, "nome": "Placa-Mãe", "preco": 800 },
+		{ "id": 17, "nome": "Cooler", "preco": 150 },
+		{ "id": 18, "nome": "Cabo HDMI", "preco": 50 },
+		{ "id": 19, "nome": "Cabo USB", "preco": 30 },
+		{ "id": 20, "nome": "Adaptador de Energia", "preco": 100 }
+	]
+}

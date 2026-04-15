@@ -1,0 +1,8 @@
+{
+	"name": "ui5-fiori-ecommerce",
+	"private": true,
+	"description": "App Fiori/Open UI5 — catálogo e-commerce simples",
+	"scripts": {
+		"start": "npx --yes serve webapp -l 8080"
+	}
+}
